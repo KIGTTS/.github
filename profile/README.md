@@ -15,9 +15,11 @@ KIGTTS 将大字幕、语音交流与创作工具放在一起，也为每个人�
 - [KIGTTS](https://github.com/KIGTTS/KIGTTSNEXT) · 大字幕、朗读、聆听字幕和随身工具
 - [KPM](https://github.com/KIGTTS/KPM) · 浏览插件和资源
 - [面部贴纸](https://github.com/KIGTTS/face-stickers) · 下载像素墨镜和星光表情
+- [Windows 朗读引擎](https://github.com/LHT02/KIGTTS/tree/main/desktop_engine) · Windows 源码和 Unity 接口
+- [美术资料](https://github.com/KIGTTS/KIGTTS-Artwork) · 品牌素材、印刷稿和更新海报模板
 
 ### 一起创作
 
-可以在 KIGTTS 的实验性功能中打开插件编辑器，从 Lua 或原生模板开始。接口及示例见 [插件 SDK 与开发文档](https://github.com/KIGTTS/plugin-sdk) 和 [插件模板](https://github.com/LHT02/KIGTTS-PLUGIN-TEMPLATES)。
+可以在 KIGTTS 的实验性功能中打开插件编辑器，从 Lua 或原生模板开始。接口及示例见 [插件 SDK 与开发文档](https://github.com/KIGTTS/plugin-sdk) 和 [插件模板](https://github.com/KIGTTS/KIGTTS-PLUGIN-TEMPLATES)。
 
 各项目独立维护，许可请查看对应仓库的 `LICENSE` 与 `NOTICE`。
