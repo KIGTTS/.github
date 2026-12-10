@@ -15,7 +15,7 @@ KIGTTS 将大字幕、语音交流与创作工具放在一起，也为每个人�
 - [KIGTTS](https://github.com/KIGTTS/KIGTTSNEXT) · 大字幕、朗读、聆听字幕和随身工具
 - [KPM](https://github.com/KIGTTS/KPM) · 浏览插件和资源
 - [面部贴纸](https://github.com/KIGTTS/face-stickers) · 下载像素墨镜和星光表情
-- [Windows 朗读引擎](https://github.com/LHT02/KIGTTS/tree/main/desktop_engine) · Windows 源码和 Unity 接口
+- [Windows 朗读引擎与 Unity SDK](https://github.com/KIGTTS/KIGTTS-Windows-Engine) · Windows 源码、构建说明和 Unity 接入
 - [美术资料](https://github.com/KIGTTS/KIGTTS-Artwork) · 品牌素材、印刷稿和更新海报模板
 
 ### 一起创作
