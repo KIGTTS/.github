@@ -4,7 +4,7 @@
   <img alt="KIGTTS" src="https://raw.githubusercontent.com/KIGTTS/.github/main/profile/assets/banner-light.svg" width="100%">
 </picture>
 
-让文字被看见，让声音被听见。
+娃娃们的随身对白框
 
 KIGTTS 将大字幕、语音交流与创作工具放在一起，也为每个人留出自由扩展的空间。
 
